@@ -1,0 +1,966 @@
+<!DOCTYPE html>
+<html lang="ko" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SKCE | 반도체의 미래, 유리에서 시작된다</title>
+
+    <!-- Tailwind CDN (설치/빌드 없이 바로 디자인 적용) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              skred: '#EA002C',
+              skorange: '#FF6A00',
+            },
+          },
+        },
+      };
+    </script>
+
+    <style>
+      /* 부드러운 본문 가독성 */
+      .prose-like p {
+        margin-top: 0.9rem;
+      }
+      .prose-like h3 {
+        margin-top: 1.25rem;
+        font-weight: 800;
+      }
+      .prose-like ul {
+        margin-top: 0.75rem;
+        padding-left: 1rem;
+        list-style: disc;
+      }
+      .prose-like li {
+        margin-top: 0.35rem;
+      }
+    </style>
+  </head>
+
+  <body class="bg-white text-zinc-900">
+    <!-- Header -->
+    <header
+      class="sticky top-0 z-40 border-b border-zinc-200 bg-white/85 backdrop-blur"
+    >
+      <div
+        class="mx-auto flex max-w-5xl items-center justify-between px-4 py-3"
+      >
+        <div class="flex items-center gap-3">
+          <div
+            class="h-9 w-9 rounded-xl shadow-sm"
+            style="
+              background: linear-gradient(135deg, #ea002c 0%, #ff6a00 100%);
+            "
+            aria-hidden="true"
+          ></div>
+          <div class="leading-tight">
+            <div class="text-sm font-extrabold">SKCE Pre-Mission</div>
+            <div class="text-xs text-zinc-500">
+              White editorial · Red &amp; Orange accents
+            </div>
+          </div>
+        </div>
+
+        <nav class="hidden gap-5 text-sm text-zinc-600 sm:flex">
+          <a href="#outline" class="hover:text-zinc-900">Outline</a>
+          <a href="#concept" class="hover:text-zinc-900">Concept</a>
+          <a href="#skc" class="hover:text-zinc-900">SKC</a>
+          <a href="#interview" class="hover:text-zinc-900">Interview</a>
+        </nav>
+
+        <button
+          data-open="full"
+          class="rounded-2xl px-4 py-2 text-xs font-extrabold text-white shadow-sm hover:shadow"
+          style="background: linear-gradient(135deg, #ea002c 0%, #ff6a00 100%)"
+        >
+          Read more
+        </button>
+      </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="relative overflow-hidden">
+      <!-- soft glow -->
+      <div
+        class="pointer-events-none absolute inset-0 -z-10 opacity-40 blur-3xl"
+        style="
+          background: radial-gradient(
+              circle at 20% 20%,
+              rgba(234, 0, 44, 0.16) 0%,
+              transparent 55%
+            ),
+            radial-gradient(
+              circle at 80% 60%,
+              rgba(255, 106, 0, 0.16) 0%,
+              transparent 55%
+            );
+        "
+      ></div>
+
+      <div class="mx-auto max-w-5xl px-4 py-14">
+        <p
+          class="inline-flex items-center gap-2 rounded-full border border-zinc-200 bg-white px-3 py-1 text-xs font-semibold text-zinc-700 shadow-sm"
+        >
+          예비 SKC 취재기자 · 편수정
+        </p>
+
+        <h1 class="mt-4 text-4xl font-extrabold tracking-tight sm:text-5xl">
+          반도체의 미래,
+          <span
+            class="bg-gradient-to-r from-skred to-skorange bg-clip-text text-transparent"
+          >
+            유리에서 시작된다
+          </span>
+          
+        </h1>
+
+        <p class="mt-4 max-w-3xl text-sm leading-relaxed text-zinc-600">
+          AI는 이제 일상과 산업 전반을 바꾸는 핵심 기술이 되었습니다.<br />
+          그 중심에는 AI 성능을 좌우하는 반도체가 있고, AI가 고도화될수록 반도체는 더 안정적이고 효율적으로 작동해야 합니다.<br />
+          그리고 그 변화를 가능하게 하는 기술로 유리기판(Glass Substrate)이 차세대 핵심 솔루션으로 주목받고 있습니다.<br />
+          이번 기사에서는 유리기판이 무엇인지, 왜 지금 ‘Game Changer’로 불리는지, 그리고 SKC가 어떤 미래를 준비하고 있는지 쉽게 정리해보겠습니다.<br /></br>
+          <b class="text-zinc-900">미래를 바꿀 Game Changer, 유리기판이 궁금하다면 아래로 내려주세요! 👇</b>
+        </p>
+        
+
+        <div class="mt-6 flex flex-wrap gap-3">
+        
+          <a
+            href="#outline"
+            class="rounded-2xl border border-zinc-200 bg-white px-5 py-3 text-sm font-extrabold text-zinc-900 shadow-sm hover:shadow"
+          >
+            Outline
+          </a>
+
+          <a
+            href="#interview"
+            class="rounded-2xl border border-zinc-200 bg-white px-5 py-3 text-sm font-extrabold text-zinc-900 shadow-sm hover:shadow"
+          >
+            Interview
+          </a>
+        </div>
+
+        <!-- Highlights -->
+        <div class="mt-10 grid gap-3 sm:grid-cols-3">
+          <div
+            class="rounded-3xl border border-zinc-200 bg-white p-4 shadow-sm"
+          >
+            <div class="text-xs font-extrabold text-skorange">WHY</div>
+            <div class="mt-1 text-sm font-extrabold">
+              AI 시대, 패키징 혁신은 필수
+            </div>
+            <div class="mt-2 text-xs text-zinc-600">
+              전력·발열·연결, 이제 패키징이 성능을 결정합니다
+            </div>
+          </div>
+          <div
+            class="rounded-3xl border border-zinc-200 bg-white p-4 shadow-sm"
+          >
+            <div class="text-xs font-extrabold text-skred">WHAT</div>
+            <div class="mt-1 text-sm font-extrabold">
+              유리기판 = 차세대 Game Changer
+            </div>
+            <div class="mt-2 text-xs text-zinc-600">
+              정밀·안정·고속 신호, 유리기판이 판도를 바꿉니다
+            </div>
+          </div>
+          <div
+            class="rounded-3xl border border-zinc-200 bg-white p-4 shadow-sm"
+          >
+            <div class="text-xs font-extrabold text-skorange">SKC</div>
+            <div class="mt-1 text-sm font-extrabold">
+              Absolics로 상업화 기반 구축
+            </div>
+            <div class="mt-2 text-xs text-zinc-600">
+              미국 Absolics에서 상용화를 현실로 만들고 있습니다
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="mt-0">
+      
+        
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <!-- Outline -->
+    <section id="outline" class="mx-auto max-w-5xl px-4 py-10">
+      <h2 class="text-xl font-extrabold">Outline</h2>
+      <p class="mt-2 text-sm text-zinc-600">
+        카드 클릭 시 해당 섹션으로 이동합니다.
+      </p>
+
+      <div class="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+        <a
+          href="#concept"
+          class="rounded-3xl border border-zinc-200 bg-white p-5 shadow-sm hover:shadow"
+        >
+          <div class="text-xs font-extrabold text-skred">01</div>
+          <div class="mt-1 text-sm font-extrabold">패키징이 왜 중요할까?</div>
+          <div class="mt-2 text-xs text-zinc-600">
+            칩을 실제로 작동하게 만드는 마지막 연결 기술
+          </div>
+        </a>
+
+        <a
+          href="#glass"
+          class="rounded-3xl border border-zinc-200 bg-white p-5 shadow-sm hover:shadow"
+        >
+          <div class="text-xs font-extrabold text-skorange">02</div>
+          <div class="mt-1 text-sm font-extrabold">유리기판이란?</div>
+          <div class="mt-2 text-xs text-zinc-600">
+            칩 성능을 좌우하는 차세대 패키징 기판
+          </div>
+        </a>
+
+        <a
+          href="#ai"
+          class="rounded-3xl border border-zinc-200 bg-white p-5 shadow-sm hover:shadow"
+        >
+          <div class="text-xs font-extrabold text-skred">03</div>
+          <div class="mt-1 text-sm font-extrabold">왜 AI 시대 핵심인가?</div>
+          <div class="mt-2 text-xs text-zinc-600">
+            전력·발열·초고속 신호 요구가 커졌습니다
+          </div>
+        </a>
+
+        <a
+          href="#skc"
+          class="rounded-3xl border border-zinc-200 bg-white p-5 shadow-sm hover:shadow"
+        >
+          <div class="text-xs font-extrabold text-skorange">04</div>
+          <div class="mt-1 text-sm font-extrabold">SKC의 도전</div>
+          <div class="mt-2 text-xs text-zinc-600">
+            Absolics 중심으로 상업화 로드맵을 구축 중입니다
+          </div>
+        </a>
+
+        <a
+          href="#interview"
+          class="rounded-3xl border border-zinc-200 bg-white p-5 shadow-sm hover:shadow"
+        >
+          <div class="text-xs font-extrabold text-skred">05</div>
+          <div class="mt-1 text-sm font-extrabold">사업개발팀 인터뷰</div>
+          <div class="mt-2 text-xs text-zinc-600">
+            기술을 시장으로 연결하는 현장의 답을 듣다
+          </div>
+        </a>
+
+        <a
+          href="#ending"
+          class="rounded-3xl border border-zinc-200 bg-white p-5 shadow-sm hover:shadow"
+        >
+          <div class="text-xs font-extrabold text-skorange">06</div>
+          <div class="mt-1 text-sm font-extrabold">결론</div>
+          <div class="mt-2 text-xs text-zinc-600 leading-relaxed">
+            AI 시대의 판도를 바꾸는 시작점,<br />
+            SKC의 유리기판입니다
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- Sections -->
+    <section id="concept" class="mx-auto max-w-5xl px-4 py-10">
+      <div class="rounded-3xl border border-zinc-200 bg-white p-6 shadow-sm">
+        <div class="text-xs font-extrabold text-skorange">CONCEPT</div>
+        <h2 class="mt-2 text-xl font-extrabold">
+          패키징은 왜 중요할까? 🤔
+        </h2>
+        <div class="mt-3 prose-like text-sm leading-relaxed text-zinc-700">
+          <p>
+            패키징은 한마디로 반도체 칩을 실제로 쓸 수 있게 연결하고 보호하는 과정입니다.
+          </p>
+          <p>
+            좋은 칩이 있더라도 전기가 흐르고 신호가 오가며 열을 버티는 구조가 받쳐주지 않으면 성능을 제대로 낼 수 없습니다.
+          </p>
+          <p>그리고 이 패키징의 핵심 부품이 기판(Substrate)입니다.</p>
+          <p>기판은 반도체 칩이 올라가는 바닥이자, 신호가 지나가는 길이에요.</p>
+          <p>
+            AI 시대처럼 연결이 더 복잡해질수록, 기판의 성능은 반도체 성능을
+            좌우하는 중요한 요소가 됩니다. <p> 바로 이 지점에서 주목받는는
+            기술이 바로 <b>유리기판(Glass Substrate)</b>입니다✨
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="glass" class="mx-auto max-w-5xl px-4 py-10">
+      <div class="rounded-3xl border border-zinc-200 bg-white p-6 shadow-sm">
+        <div class="text-xs font-extrabold text-skred">TECH</div>
+        <h2 class="mt-2 text-xl font-extrabold">유리기판이란 무엇인가?</h2>
+        <div class="mt-3 prose-like text-sm leading-relaxed text-zinc-700">
+          <p>
+            유리기판(Glass Substrate)은 유리를 기반으로 만든 반도체 패키징
+            기판으로, 칩과 외부 회로를 연결해 성능·안정성을 좌우하는 핵심
+            부품입니다.
+          </p>
+          <p>
+            그동안 반도체 기판은 주로 유기(플라스틱) 계열 소재가 널리 사용돼
+            왔습니다. 반도체 성능이 지금처럼 복잡하지 않을 때는 충분히 좋은
+            선택이었죠.
+          </p>
+          <p>
+            하지만 AI, 서버, 클라우드 컴퓨팅처럼 고성능 반도체가 현실에서
+            요구하는 조건이 높아지면서, 기존 기판만으로는 성능을 안정적으로
+            뒷받침하기 <br />어려운 상황이 점점 늘고 있습니다.
+          </p>
+        </div>
+
+        <div class="mt-6 rounded-3xl border border-zinc-200 bg-zinc-50 p-5">
+          <div class="text-sm font-extrabold">유리기판이 주목받는 이유</div>
+          <ul class="mt-3 space-y-2 text-sm text-zinc-700">
+            <li>높은 평탄도 → 더 정밀한 회로 구현</li>
+            <li>열 변화에 강한 안정성 → 고성능 환경에 유리</li>
+            <li>고속 신호 손실 개선 가능성 → 데이터 처리 효율 기대</li>
+          </ul>
+          <div class="mt-4 text-xs text-zinc-600">
+            따라서 유리기판은 고성능 반도체 패키징의 차세대 ‘게임 체인저’로
+            평가받고 있습니다. 📌
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="ai" class="mx-auto max-w-5xl px-4 py-10">
+      <div class="rounded-3xl border border-zinc-200 bg-white p-6 shadow-sm">
+        <div class="text-xs font-extrabold text-skorange">AI CONTEXT</div>
+        <h2 class="mt-2 text-xl font-extrabold">
+          유리기판이 AI의 미래 핵심으로 주목받는 이유 🤔
+        </h2>
+        <div class="mt-3 prose-like text-sm leading-relaxed text-zinc-700">
+          <p>
+            AI 기술이 확산되면서 반도체가 처리해야 할 데이터의 양과 복잡도는
+            빠르게 증가하고 있습니다. 즉, 이제 반도체는 단순히 빠르기만 하면
+            <br />되는 것이 아니라,
+          </p>
+          <ul>
+            <li>더 높은 전력 효율</li>
+            <li>더 안정적인 열 관리</li>
+            <li>더 촘촘한 연결 구조</li>
+          </ul>
+          <p>
+            까지 모두 만족해야 합니다. 이러한 조건을 기존 기판이 모두 감당하기
+            어려워지면서 유리기판이 차세대 대안으로 부상하고 있는 것이죠.
+          </p>
+          <p>
+            또한 글로벌 반도체 기업들도 상용화를 준비하며 속도를 내고 있어,
+            유리기판은 업계가 주목하는 미래 패키징 경쟁력의 핵심 축으로 <br />자리잡고
+            있습니다🚀
+          </p>
+        </div>
+
+        <div
+          class="mt-6 rounded-3xl border border-dashed border-zinc-300 bg-zinc-30 p-0 text-sm text-zinc-600"
+        >
+        <div class="mt-6 rounded-3xl border border-dashed border-zinc-300 bg-zinc-30 p-0 text-sm text-zinc-600">
+          <img
+            src="./comparison.jpg"
+            alt="기존 vs 유리기판 비교표"
+            class="w-full rounded-2xl border border-zinc-200 shadow-sm"
+            loading="lazy"
+          />
+        </div>
+        
+        </div>
+      </div>
+    </section>
+
+    <section id="skc" class="mx-auto max-w-5xl px-4 py-10">
+      <div class="rounded-3xl border border-zinc-200 bg-white p-6 shadow-sm">
+        <div class="text-xs font-extrabold text-skred">SKC</div>
+        <h2 class="mt-2 text-xl font-extrabold">SKC의 유리기판 기술과 도전</h2>
+        <div class="mt-3 prose-like text-sm leading-relaxed text-zinc-700">
+          <p>
+            SKC는 유리기판을 단순한 신사업이 아니라, <b>미래 반도체 산업의 판을
+            바꿀 핵심 기술</b>로 보고 선제적으로 준비해 왔습니다.
+          </p>
+          <p>
+            이를 위해 미국 조지아주에 유리기판 기술 개발·생산을 담당하는 자회사
+            <b>앱솔릭스(Absolics)</b>를 설립하고, 글로벌 시장 선점을 위한 상업화
+            기반을 <br />구축하고 있습니다.
+          </p>
+          <p>
+            앱솔릭스는 현지 공장에서 프로토타입 생산과 양산 준비를 병행하며,
+            유리기판 상용화를 현실로 만들기 위한 단계를 차근차근 밟아가고
+            있습니다. 
+          </p>
+          <p>
+            또한 SKC는 시장 변화에 맞춰 기술을 고도화하고, 고객 검증과 적용
+            가능성을 높이는 방향으로 사업을 확장 중입니다.
+          </p>
+          <p>
+            AI 시대가 커질수록 반도체는 더 진화해야 하고, 그 과정에서 패키징
+            혁신은 선택이 아닌 필수가 됩니다. SKC는 그 흐름 속에서
+            유리기판이라는 기술로 새로운 가능성을 만들어가고 있습니다. ✨
+          </p>
+        </div>
+
+        <div class="mt-6 grid gap-3 sm:grid-cols-3">
+          <div class="rounded-3xl border border-zinc-200 bg-zinc-50 p-4">
+            <div class="text-xs font-extrabold text-skorange">1</div>
+            <div class="mt-1 text-sm font-extrabold">상업화 기반 구축</div>
+            <div class="mt-2 text-xs text-zinc-600">
+              생산 체계·품질 기준까지 함께 세팅
+            </div>
+          </div>
+          <div class="rounded-3xl border border-zinc-200 bg-zinc-50 p-4">
+            <div class="text-xs font-extrabold text-skred">2</div>
+            <div class="mt-1 text-sm font-extrabold">고객 요구 기반 검증</div>
+            <div class="mt-2 text-xs text-zinc-600">
+              테스트·적용성 평가로 가능성 확대
+            </div>
+          </div>
+          <div class="rounded-3xl border border-zinc-200 bg-zinc-50 p-4">
+            <div class="text-xs font-extrabold text-skorange">3</div>
+            <div class="mt-1 text-sm font-extrabold">시장 확장 전략</div>
+            <div class="mt-2 text-xs text-zinc-600">
+              가치/확산 경로를 ‘사업’으로 연결
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bridge -->
+    <section class="mx-auto max-w-5xl px-4 py-10">
+      <div class="rounded-3xl border border-zinc-200 bg-white p-6 shadow-sm">
+        <div class="text-xs font-extrabold text-skorange">QUESTION</div>
+        <div class="mt-2 text-lg font-extrabold">
+          “그래서 유리기판이 정말 AI 시대의 핵심이 될까?” “SKC는 지금 어디까지
+          와 있을까?” 🤔
+        </div>
+        <p class="mt-3 text-sm leading-relaxed text-zinc-700">
+          이 질문에 가장 가까운 곳에서 답을 줄 수 있는 기술과 시장을 연결하는
+          SKC 사업개발팀 관계자를 만나 유리기판의 현재와 미래를 들어봤습니다. 🎤</div></div>
+          
+          <img
+          src="./imagesinterview-banner.jpg"
+          alt="SKC 인터뷰 - 유리기판으로 보는 AI 반도체 미래"
+          class="w-full h-75 object-contain bg-white"
+          loading="lazy"
+        />
+        </div>
+      </div>
+    </section>
+
+    <!-- Interview -->
+    <section id="interview" class="mx-auto max-w-5xl px-4 py-10">
+      <div class="rounded-3xl border border-zinc-200 bg-white p-6 shadow-sm">
+        <div
+          class="flex flex-col gap-2 sm:flex-row sm:items-end sm:justify-between"
+        >
+          <div>
+            <div class="text-xs font-extrabold text-skred">INTERVIEW</div>
+            <h2 class="mt-2 text-xl font-extrabold">
+              [인터뷰 통합본] SKC 사업개발 5년차 담당자에게 묻다
+            </h2>
+            <p class="mt-2 text-sm text-zinc-600">
+              질문을 클릭하면 답변이 펼쳐집니다.
+            </p>
+          </div>
+
+          <button
+            class="mt-3 rounded-2xl border border-zinc-200 bg-zinc-50 px-4 py-2 text-xs font-extrabold hover:bg-white sm:mt-0"
+            id="expandAll"
+          >
+            모두 펼치기 / 접기
+          </button>
+        </div>
+
+        <div class="mt-6 space-y-3">
+          <!-- Q1 -->
+          <div class="rounded-3xl border border-zinc-200 bg-white p-5">
+            <button
+              class="w-full text-left text-sm font-extrabold"
+              data-acc="q1"
+            >
+              Q1. 안녕하세요! 자기 소개 부탁드립니다.
+            </button>
+            <div
+              class="mt-3 hidden text-sm leading-relaxed text-zinc-700"
+              id="q1"
+            >
+              안녕하세요. 저는 SKC에서 유리기판(Glass Substrate) 사업을 담당하고
+              있는 사업개발팀 5년차 담당자 성경춘(SKC)입니다. 사업개발은 쉽게
+              말해 기술이 시장에서 실제로 쓰일 수 있도록 고객과 연결하고, 사업의
+              방향과 실행 전략을 만들어가는 역할입니다. 특히 유리기판처럼 새로운
+              기술은 좋은 기술인 것만으로는 부족해서, 고객이 요구하는 조건과
+              적용 환경을 함께 맞춰가는 과정이 중요합니다. 저는 그 과정에서 고객
+              니즈를 파악하고 내부 기술·생산 조직과 협업해 상업화 가능성을
+              구체화하는 업무를 맡고 있습니다.
+            </div>
+          </div>
+
+          <!-- Q2 -->
+          <div class="rounded-3xl border border-zinc-200 bg-white p-5">
+            <button
+              class="w-full text-left text-sm font-extrabold"
+              data-acc="q2"
+            >
+              Q2. 유리기판을 한 문장으로 소개해주세요!
+            </button>
+            <div
+              class="mt-3 hidden text-sm leading-relaxed text-zinc-700"
+              id="q2"
+            >
+              유리기판은 AI 시대의 고성능 반도체가 더 빠르고 효율적으로
+              작동하도록 돕는 차세대 패키징 기판입니다. 
+            </div>
+          </div>
+
+          <!-- Q3 -->
+          <div class="rounded-3xl border border-zinc-200 bg-white p-5">
+            <button
+              class="w-full text-left text-sm font-extrabold"
+              data-acc="q3"
+            >
+              Q3. 왜 지금 유리기판이 Game Changer라고 불리는 걸까요?
+            </button>
+            <div
+              class="mt-3 hidden text-sm leading-relaxed text-zinc-700"
+              id="q3"
+            >
+              한마디로 말하면, AI가 커지면서 반도체가 감당해야 하는 조건이
+              완전히 달라졌기 때문입니다. 🤖 예전에는 “칩 성능(연산 속도)”이
+              핵심이었다면, 지금은 AI 서버·데이터센터 환경에서 전력 효율, 발열
+              관리, 연결 밀도(칩과 칩을 얼마나 촘촘하고 빠르게 연결하는지) 같은
+              요소들이 성능을 좌우합니다. 그리고 이 조건을 실제로 구현해주는
+              무대가 바로 패키징이며, 그 중심에 있는 부품이
+              기판(Substrate)입니다. 유리기판은 기존 기판 대비 더 정밀한 구조
+              구현 가능성과 안정적인 특성으로 AI 시대 요구에 대응할 수 있어
+              ‘게임 체인저’로 주목받고 있습니다. 🚀
+            </div>
+          </div>
+
+          <!-- Q4 -->
+          <div class="rounded-3xl border border-zinc-200 bg-white p-5">
+            <button
+              class="w-full text-left text-sm font-extrabold"
+              data-acc="q4"
+            >
+              Q4. 기존 플라스틱(유기) 기판과 비교했을 때, 가장 큰 차이는
+              무엇인가요?
+            </button>
+            <div
+              class="mt-3 hidden text-sm leading-relaxed text-zinc-700"
+              id="q4"
+            >
+              가장 큰 차이는 “정밀도와 안정성”입니다. 유리기판은 표면이 더
+              평평하고 균일해 미세한 회로(신호 길)를 정교하게 구현할 가능성이
+              크고, AI 서버처럼 고속·고온 환경에서는 기판이 열과 구조 변화에
+              얼마나 안정적으로 버티는지가 중요한데 유리기판은 이 부분에서
+              강점을 기대할 수 있습니다. 정리하면, 유기 기판이 지금까지 산업을
+              안정적으로 받쳐온 “표준”이었다면, 유리기판은 AI 시대에 필요한 더
+              높은 성능 조건을 맞추기 위한 차세대 옵션이라고 보시면 됩니다. 
+            </div>
+          </div>
+
+          <!-- Q5 -->
+          <div class="rounded-3xl border border-zinc-200 bg-white p-5">
+            <button
+              class="w-full text-left text-sm font-extrabold"
+              data-acc="q5"
+            >
+              Q5. 유리기판이 기존 기판을 완전히 대체하게 될까요?
+            </button>
+            <div
+              class="mt-3 hidden text-sm leading-relaxed text-zinc-700"
+              id="q5"
+            >
+              단기간에 ‘완전 대체’라기보다는, 필요한 분야부터 ‘점진적으로
+              확대’될 가능성이 큽니다. 반도체는 제품마다 요구 조건이 다르기
+              때문에, 기존 유기 기판도 충분히 경쟁력이 있는 영역이 많습니다.
+              다만 유리기판은 AI 서버·데이터센터·HPC처럼 성능 요구가 높은
+              분야에서 먼저 적용이 확대될 수 있습니다. 결국 시장은 성능 + 검증 +
+              양산성이 함께 갖춰져야 움직이기 때문에, 한 번에 바뀌기보다는
+              검증이 끝난 영역부터 자연스럽게 확산되는 흐름이 될 가능성이
+              높습니다.
+            </div>
+          </div>
+
+          <!-- Q6 -->
+          <div class="rounded-3xl border border-zinc-200 bg-white p-5">
+            <button
+              class="w-full text-left text-sm font-extrabold"
+              data-acc="q6"
+            >
+              Q6. SKC는 유리기판 사업에서 어떤 역할을 하고 있나요?
+            </button>
+            <div
+              class="mt-3 hidden text-sm leading-relaxed text-zinc-700"
+              id="q6"
+            >
+              SKC는 유리기판을 ‘기술 가능성’에 머무르지 않게, 실제 시장에서
+              쓰이는 ‘상업화 단계’로 연결하는 역할을 하고 있습니다.  크게 세
+              가지로 정리할 수 있습니다.
+              <ul class="mt-3 list-disc pl-5">
+                <li>
+                  <b>상업화 기반 구축</b> — 미국 자회사 앱솔릭스(Absolics)를
+                  중심으로 생산 체계와 품질 기준을 구축
+                </li>
+                <li>
+                  <b>고객 요구 기반 검증 및 적용 가능성 확대</b> — 고객 관점의
+                  조건을 파악하고 내부 조직과 협업해 적용 가능성을 높임
+                </li>
+                <li>
+                  <b>시장 확장을 위한 사업 전략 설계</b> — 유리기판을 차세대
+                  성장동력으로 연결하는 전략을 구체화
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Q7 -->
+          <div class="rounded-3xl border border-zinc-200 bg-white p-5">
+            <button
+              class="w-full text-left text-sm font-extrabold"
+              data-acc="q7"
+            >
+              Q7. 사업개발 관점에서 가장 중요한 포인트는 무엇인가요? 취준생에게
+              한마디 부탁드립니다.
+            </button>
+            <div
+              class="mt-3 hidden text-sm leading-relaxed text-zinc-700"
+              id="q7"
+            >
+              사업개발의 핵심은 좋은 기술을 고객이 실제로 선택할 수 있는 가치로
+              바꾸는 것입니다. ✨ 특히 SKC처럼 B2B 중심 기업은 고객이 ‘개인’이
+              아니라 ‘조직’이기 때문에, 사업개발의 접근 방식도 구조적이고
+              장기적인 관점이 필요합니다.
+              <br /><br />
+              B2B에서는 고객사가 기술을 도입할 때 단순히 “좋아 보인다”로
+              결정하지 않습니다. 대부분 품질·신뢰성 검증 → 샘플 테스트 → 적용성
+              평가 → 공급 안정성 확인 → 내부 의사결정 같은 단계가 필요하고, 그
+              과정에서 여러 부서(개발/품질/구매/생산)가 함께 판단합니다. 그래서
+              사업개발은 단순히 ‘판매’가 아니라, 고객이 검토하는 전 과정에서
+              기술과 시장 사이를 연결해주는 역할에 가깝습니다. 🤝
+              <br /><br />
+              취업 준비생 분들께는 기술 지식도 중요하지만, 그 이상으로
+              <ul class="mt-3 list-disc pl-5">
+                <li>고객의 의사결정 구조를 이해하는 관점</li>
+                <li>데이터와 근거로 설명하는 힘</li>
+                <li>여러 조직과 함께 움직이는 협업 역량</li>
+              </ul>
+              을 꼭 키워보시라고 말씀드리고 싶어요. 마지막으로, 사업개발에서
+              정말 강력한 능력은 “내가 이해한 기술을, 고객이 이해할 수 있는
+              언어로 바꾸는 힘”입니다. 이 역량이 쌓이면 B2B 현장에서 확실한
+              경쟁력이 됩니다. 💪✨
+            </div>
+          </div>
+
+          <!-- Q8 -->
+          <div class="rounded-3xl border border-zinc-200 bg-white p-5">
+            <button
+              class="w-full text-left text-sm font-extrabold"
+              data-acc="q8"
+            >
+              Q8. SKC가 유리기판을 통해 그리고 있는 미래는 어떤 모습인가요?
+            </button>
+            <div
+              class="mt-3 hidden text-sm leading-relaxed text-zinc-700"
+              id="q8"
+            >
+              SKC는 유리기판을 통해 AI 시대 반도체 패키징의 ‘다음 표준’을
+              만들어가는 핵심 플레이어가 되는 미래를 그리고 있습니다. ✨ 방향은
+              크게 세 가지입니다.
+              <ul class="mt-3 list-disc pl-5">
+                <li>
+                  <b>AI 인프라 성장과 함께 필수 기술로 자리 잡는 미래</b> —
+                  데이터센터·서버 수요가 커질수록 역할 확대 🚀
+                </li>
+                <li>
+                  <b>소재 기업을 넘어 솔루션 파트너로 확장</b> — 검증·품질·양산
+                  안정성까지 함께 설계 🤝
+                </li>
+                <li>
+                  <b>글로벌 시장에서 경쟁력 증명</b> — 앱솔릭스 중심의 생산·검증
+                  체계 구축 🌍
+                </li>
+              </ul>
+              정리하면, 유리기판은 단순한 신사업이 아니라 SKC가 AI 시대 반도체
+              생태계에서 맡게 될 역할을 확장하는 성장 전략입니다.
+              <div
+                class="mt-4 rounded-2xl border border-dashed border-zinc-300 bg-zinc-50 p-4 text-sm text-zinc-600"
+              >
+                📌 (여기에 “SKC + 유리기판 이미지” 넣기)
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interview takeaway -->
+        <div class="mt-8 rounded-3xl border border-zinc-200 bg-zinc-50 p-5">
+          <div class="text-xs font-extrabold text-skorange">TAKEAWAY</div>
+          <div class="mt-2 text-sm font-extrabold">
+            유리기판은 ‘기술’이 아니라, 고객 검증과 상업화까지 연결되는
+            ‘전략’이다.
+          </div>
+          <p class="mt-2 text-sm leading-relaxed text-zinc-700">
+            기술을 개발하는 것에서 끝나는 것이 아니라, 고객 검증과 상용화
+            준비까지 차근차근 현실로 만들어가는 과정 자체가 SKC의 경쟁력이라는
+            점이 인상 깊었습니다.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ending -->
+    <section id="ending" class="mx-auto max-w-5xl px-4 py-14">
+      <div class="rounded-3xl border border-zinc-200 bg-white p-6 shadow-sm">
+        <div class="text-xs font-extrabold text-skred">ENDING</div>
+        <h2 class="mt-2 text-xl font-extrabold">마무리</h2>
+
+        <div class="mt-3 prose-like text-sm leading-relaxed text-zinc-700">
+          <p>
+            지금까지 유리기판이 왜 AI 시대의 Game Changer로 주목받는지, 그리고
+            SKC가 이 기술을 어떤 관점에서 준비하고 있는지 살펴봤습니다.
+          </p>
+          <p>
+            이번 인터뷰를 통해 유리기판은 시장과 고객이 요구하는 조건을
+            충족시키기 위한 전략적 기술이라는 점을 확인할 수 있었습니다. 기술을
+            개발하는 것에서 끝나는 것이 아니라, 고객 검증과 상용화 준비까지
+            차근차근 현실로 만들어가는 과정 자체가 SKC의 경쟁력이라는 점도 인상
+            깊었습니다.
+          </p>
+          <p>
+            무엇보다 기대되는 부분은 SKC가 유리기판을 AI 시대 반도체 생태계
+            안에서 새로운 기준을 만들어갈 가능성을 보여주고 있다는 점입니다.
+            앞으로 유리기판이 고성능 반도체 시장에서 어떤 방식으로 확산될지,
+            그리고 그 흐름 속에서 SKC가 어떤 속도와 방향으로 성장해
+            나갈지—지금보다 더 큰 변화를 기대하게 됩니다. 🚀
+          </p>
+          <p>
+            반도체의 미래는 결국, 보이지 않는 기술에서 시작됩니다. 그리고 그
+            시작점에 SKC의 유리기판이 있습니다.
+          </p>
+          <p class="font-semibold">
+            그럼, <b>AI 시대 패키징 혁신의 Game Changer ✨ ‘유리기판’</b>과 이를
+            통해 미래를 준비하는 SKC의 도전에 대한 소개를 마무리하겠습니다.
+            다음에도 더 흥미롭고 도움이 되는 소식으로 SKC NEWS에서 다시
+            찾아뵙겠습니다. 😊
+          </p>
+          <p class="font-extrabold">
+            지금까지 SKC 예비 취재기자, 편수정이었습니다!
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="border-t border-zinc-200 bg-white py-10">
+      <div class="mx-auto max-w-5xl px-4">
+        <div
+          class="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between"
+        >
+          <div class="text-sm font-extrabold">SKCE Pre-Mission Web Article</div>
+          <div class="text-xs text-zinc-500">
+            © <span id="year"></span> · Built as a single-page editorial
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Modal (Full article) -->
+    <div
+      id="modal"
+      class="fixed inset-0 z-50 hidden items-end justify-center bg-black/30 p-4 sm:items-center"
+    >
+      <div
+        class="w-full max-w-3xl overflow-hidden rounded-3xl bg-white shadow-xl"
+      >
+        <div class="border-b border-zinc-200 bg-white p-5">
+          <div class="flex items-start justify-between gap-4">
+            <div>
+              <div class="text-xs font-extrabold text-skorange">
+                FULL ARTICLE
+              </div>
+              <div class="mt-1 text-lg font-extrabold">
+                반도체의 미래, 유리에서 시작된다 ✨
+              </div>
+              <div class="mt-2 text-sm text-zinc-600">
+                네가 쓴 글 전체를 한 번에 읽을 수 있어요.
+              </div>
+            </div>
+            <button
+              id="closeModal"
+              class="rounded-2xl border border-zinc-200 px-3 py-2 text-sm font-extrabold hover:bg-zinc-50"
+            >
+              Close
+            </button>
+          </div>
+        </div>
+
+        <div
+          class="max-h-[70vh] overflow-auto p-5 prose-like text-sm leading-relaxed text-zinc-700"
+        >
+          <h3>유리기판으로 여는 AI 시대 — SKC의 도전</h3>
+          <p>
+            안녕하세요. 예비 SKC 취재기자 편수정입니다!<br />
+            AI는 이제 일상과 산업 전반을 바꾸는 핵심 기술이 됐습니다. 🤖 그
+            중심에는 AI 성능을 좌우하는 반도체가 있고, AI가 고도화될수록
+            반도체는 더 빠르고 효율적이며 안정적으로 작동해야 합니다.
+          </p>
+          <p>
+            특히 AI 서버·데이터센터에서는 전력 효율과 발열 관리까지 함께
+            해결해야 하죠. 이때 중요한 것이 바로 패키징(Packaging)입니다. 🔧 칩
+            성능을 실제 제품에서 구현하는 ‘마지막 완성 과정’이며, 그 경쟁의 핵심
+            부품으로 유리기판(Glass Substrate)이 차세대 Game Changer로 주목받고
+            있습니다.
+          </p>
+          <p>
+            ✨이번 기사에서는 유리기판이 무엇인지, 왜 지금 주목받고 있는지,
+            그리고 SKC가 어떤 미래를 그리고 있는지 쉽게 정리해보겠습니다. 미래를
+            바꿀 Game Changer, 유리기판이 궁금하다면 이 기사—놓치지 마세요! 👀
+          </p>
+
+          <h3>패키징이 뭐길래 중요할까? 🤔</h3>
+          <p>
+            패키징은 한마디로, 반도체 칩을 ‘실제로 쓸 수 있게’ 연결하고 보호하는
+            과정입니다. 좋은 칩이 있어도, 전기가 흐르고 신호가 오가며 열을
+            버티는 구조가 받쳐주지 않으면 성능을 제대로 낼 수 없습니다. 그리고
+            이 패키징의 핵심 부품이 기판(Substrate)입니다.
+          </p>
+          <p>
+            기판은 반도체 칩이 올라가는 바닥이자, 신호가 지나가는 길이에요. AI
+            시대처럼 연결이 더 복잡해질수록, 기판의 성능은 반도체 성능을
+            좌우하는 중요한 요소가 됩니다. 바로 이 지점에서 업계가 주목하는
+            기술이 유리기판(Glass Substrate)입니다. ✨
+          </p>
+
+          <h3>유리기판이란 무엇인가?</h3>
+          <p>
+            유리기판(Glass Substrate)은 유리를 기반으로 만든 반도체 패키징
+            기판으로, 칩과 외부 회로를 연결해 성능·안정성을 좌우하는 핵심
+            부품입니다. 그동안 반도체 기판은 주로 유기(플라스틱) 계열 소재가
+            널리 사용돼 왔습니다. 하지만 AI·서버·클라우드 컴퓨팅처럼 고성능
+            반도체의 요구 조건이 높아지면서, 기존 기판만으로는 안정적으로
+            뒷받침하기 어려운 상황이 늘고 있습니다.
+          </p>
+
+          <h3>유리기판이 주목받는 이유</h3>
+          <ul>
+            <li>높은 평탄도 → 더 정밀한 회로 구현</li>
+            <li>열 변화에 강한 안정성 → 고성능 환경에 유리</li>
+            <li>고속 신호 손실 개선 가능성 → 데이터 처리 효율 기대</li>
+          </ul>
+
+          <h3>유리기판이 AI의 미래 핵심으로 주목받는 이유 🤔</h3>
+          <p>
+            AI 기술이 확산되면서 반도체가 처리해야 할 데이터의 양과 복잡도는
+            빠르게 증가하고 있습니다. 이제 반도체는 더 높은 전력 효율, 더
+            안정적인 열 관리, 더 촘촘한 연결 구조까지 모두 만족해야 합니다.
+            이러한 조건을 기존 기판이 모두 감당하기 어려워지면서 유리기판이
+            차세대 대안으로 부상하고 있습니다.
+          </p>
+
+          <h3>SKC의 유리기판 기술과 도전</h3>
+          <p>
+            SKC는 유리기판을 단순한 신사업이 아니라, 미래 반도체 산업의 판을
+            바꿀 핵심 기술로 보고 선제적으로 준비해 왔습니다. 이를 위해 미국
+            조지아주에 유리기판 기술 개발·생산을 담당하는 자회사
+            앱솔릭스(Absolics)를 설립하고, 글로벌 시장 선점을 위한 상업화 기반을
+            구축하고 있습니다. 🏭
+          </p>
+
+          <h3>인터뷰 하이라이트</h3>
+          <p>
+            “좋은 기술을 고객이 실제로 선택할 수 있는 가치로 바꾸는 것” — 이것이
+            사업개발의 핵심이라는 답변이 인상 깊었습니다.
+          </p>
+
+          <h3>마무리</h3>
+          <p>
+            유리기판은 단순한 신사업이 아니라 SKC가 AI 시대 반도체 생태계에서
+            맡게 될 역할을 확장하는 성장 전략입니다. 반도체의 미래는 보이지 않는
+            기술에서 시작됩니다. 그리고 그 시작점에 SKC의 유리기판이 있습니다.
+            지금까지 SKC 예비 취재기자, 편수정이었습니다! 😊
+          </p>
+        </div>
+
+        <div class="border-t border-zinc-200 bg-white p-4">
+          <button
+            id="closeModal2"
+            class="w-full rounded-2xl py-3 text-sm font-extrabold text-white shadow-sm hover:shadow"
+            style="
+              background: linear-gradient(135deg, #ea002c 0%, #ff6a00 100%);
+            "
+          >
+            Back to page
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      // footer year
+      document.getElementById('year').textContent = new Date().getFullYear();
+
+      // Modal open/close
+      const modal = document.getElementById('modal');
+      const closeModal = document.getElementById('closeModal');
+      const closeModal2 = document.getElementById('closeModal2');
+
+      function openModal() {
+        modal.classList.remove('hidden');
+        modal.classList.add('flex');
+        document.body.style.overflow = 'hidden';
+      }
+      function hideModal() {
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
+        document.body.style.overflow = '';
+      }
+
+      document.querySelectorAll("[data-open='full']").forEach((btn) => {
+        btn.addEventListener('click', openModal);
+      });
+
+      closeModal.addEventListener('click', hideModal);
+      closeModal2.addEventListener('click', hideModal);
+
+      modal.addEventListener('click', (e) => {
+        if (e.target === modal) hideModal();
+      });
+
+      window.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && !modal.classList.contains('hidden'))
+          hideModal();
+      });
+
+      // Accordion
+      function toggleAccordion(id) {
+        const el = document.getElementById(id);
+        if (!el) return;
+        el.classList.toggle('hidden');
+      }
+
+      document.querySelectorAll('[data-acc]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const id = btn.getAttribute('data-acc');
+          toggleAccordion(id);
+        });
+      });
+
+      // Expand / Collapse all
+      const expandBtn = document.getElementById('expandAll');
+      let expanded = false;
+      expandBtn.addEventListener('click', () => {
+        expanded = !expanded;
+        ['q1', 'q2', 'q3', 'q4', 'q5', 'q6', 'q7', 'q8'].forEach((id) => {
+          const el = document.getElementById(id);
+          if (!el) return;
+          if (expanded) el.classList.remove('hidden');
+          else el.classList.add('hidden');
+        });
+      });
+    </script>
+  </body>
+</html>
